@@ -1,8 +1,8 @@
 name: hype-collector
 on:
   schedule:
-    - cron: "0 13 * * 1-5"     # snapshot (sommartid: 09:00 ET) - skriptet hoppar över om utanför 08:45-09:29 ET
-    - cron: "0 14 * * 1-5"     # snapshot (vintertid: 09:00 ET)
+    - cron: "45 12 * * 1-5"    # snapshot (sommartid: 08:45 ET = 14:45 svensk tid) - hoppar över om utanför 08:30-09:29 ET
+    - cron: "45 13 * * 1-5"    # snapshot (vintertid: 08:45 ET) - samma vakt
     - cron: "30 22 * * 1-5"    # utfall efter stängning
   workflow_dispatch:
     inputs:
@@ -28,6 +28,9 @@ jobs:
       - run: python collector.py ${{ steps.job.outputs.j }} ${{ github.event_name == 'workflow_dispatch' && '--no-guard' || '' }}
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Bygg arbetsbok (data/idag.xlsx)
+        run: python make_workbook.py
+        continue-on-error: true
       - name: Spara data
         run: |
           git config user.name "collector-bot"; git config user.email "collector-bot@users.noreply.github.com"
