@@ -61,6 +61,25 @@ def collect_attention(ts):
     except Exception as e: log_err(f"yahoo_screener: {e}")
     return pd.DataFrame(rows)
 
+# ---------------- jämförelsegrupp (störst marknadsvärde, oberoende av hype) ----------------
+BENCH_N = int(os.environ.get("BENCH_N", 100))
+
+def benchmark_universe():
+    """Topp BENCH_N aktier efter marknadsvärde på NASDAQ+NYSE. Hämtas varje dag så listan följer marknaden,
+    men den påverkas inte av dagens omnämnanden eller kursrörelser."""
+    rows = []
+    for ex in ("NASDAQ", "NYSE"):
+        try:
+            d = http_json(f"https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=300&offset=0&exchange={ex}&sortColumn=marketCap&sortOrder=desc")
+            rows += (d.get("data") or {}).get("table", {}).get("rows", [])
+        except Exception as e: log_err(f"screener {ex}: {e}")
+    def mc(x):
+        try: return float(str(x.get("marketCap", "")).replace(",", ""))
+        except Exception: return 0.0
+    rows = [r for r in rows if mc(r) > 0 and TICKER.match(str(r.get("symbol", "")))]
+    rows.sort(key=lambda r: -mc(r))
+    return [r["symbol"] for r in rows[:BENCH_N]]
+
 # ---------------- pre-market (Nasdaq) ----------------
 def parse_pm(d):
     out = {}
@@ -116,11 +135,15 @@ def snapshot(guard):
         s = a[a.source == src].sort_values("rank").head(n)
         if src == "stocktwits": s = s[~s.extra.str.contains("CRYPTO")]
         cand += [t for t in s.ticker if TICKER.match(t)]
-    universe = list(dict.fromkeys(cand))[:MAX_UNIVERSE]; ctx = context(universe); rows = []
+    hype = list(dict.fromkeys(cand))[:MAX_UNIVERSE]
+    bench = [t for t in benchmark_universe() if t not in hype]
+    universe = hype + bench
+    hype_set = set(hype)
+    ctx = context(universe); rows = []
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as ex: pms = list(ex.map(premarket, universe))
     for t, pm in zip(universe, pms):
-        r = dict(ts=ts, session_date=str(now_et.date()), ticker=t, **pm, **ctx.get(t, {}))
+        r = dict(ts=ts, session_date=str(now_et.date()), ticker=t, urval=("hype" if t in hype_set else "bench"), **pm, **ctx.get(t, {}))
         if t in ape.index:
             e = ape.loc[t]; e = e.iloc[0] if isinstance(e, pd.DataFrame) else e
             r.update(ape_rank=e["rank"], ape_mentions=e["mentions"], ape_mentions_24h=e["mentions_24h"], ape_rank_24h=e["rank_24h"])
@@ -130,7 +153,8 @@ def snapshot(guard):
         rows.append(r)
     df = pd.DataFrame(rows); append("candidates.csv", df)
     append("heartbeat.csv", pd.DataFrame([dict(ts=ts, attention_rows=len(att), candidates=len(df), with_premarket=int(df.get("pm_volume", pd.Series(dtype=float)).notna().sum()))]))
-    print(f"OK: {len(att)} uppmärksamhetsrader, {len(df)} kandidater, {int(df['pm_volume'].notna().sum()) if 'pm_volume' in df else 0} med pre-market-data")
+    nb = int((df.urval == "bench").sum()) if "urval" in df else 0
+    print(f"OK: {len(att)} uppmärksamhetsrader, {len(df)} rader ({len(df)-nb} hype + {nb} jämförelsegrupp), {int(df['pm_volume'].notna().sum()) if 'pm_volume' in df else 0} med pre-market-data")
     done = dt.datetime.now(ET); print(f"Klar {done:%H:%M} ET ({(done - now_et).seconds} s)")
     if guard and done.time() > dt.time(9, 30): notify("Hype-insamlare SEN", f"Snapshot klar {done:%H:%M} ET, efter USA-öppning.")
 
