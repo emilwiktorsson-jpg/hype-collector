@@ -31,8 +31,17 @@ def http_json(url, retries=2):
             if i == retries: raise
             time.sleep(2 * (i + 1))
 
+CAND_COLS = ["ts","session_date","ticker","urval","prev_close","pm_price","pm_chg","pm_chg_pct","pm_volume","pm_high","pm_low","y_prev_close","avg_vol_20","avg_dollar_vol_20","ret_5d","ret_20d","dist_ma50","ape_rank","ape_mentions","ape_mentions_24h","ape_rank_24h","st_rank","n_sources","pm_vol_pct_adv"]
+
 def append(name, df):
-    p = f"{DATA}/{name}"; df.to_csv(p, mode="a", header=not os.path.exists(p), index=False)
+    p = f"{DATA}/{name}"
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f: old = f.readline().strip().split(",")
+        if set(df.columns) <= set(old):  # skriv alltid i filens befintliga kolumnordning
+            df.reindex(columns=old).to_csv(p, mode="a", header=False, index=False); return
+        # Headern saknar kolumner som nu skrivs: arkivera gamla filen orord och borja om med ratt header.
+        os.replace(p, p.replace(".csv", f"_legacy_{dt.datetime.now():%Y%m%d%H%M%S}.csv"))
+    df.to_csv(p, mode="w", header=True, index=False)
 
 # ---------------- uppmärksamhet ----------------
 def collect_attention(ts):
@@ -151,7 +160,7 @@ def snapshot(guard):
         r["n_sources"] = int((a[a.ticker == t].source.nunique()))
         if r.get("pm_volume") is not None and r.get("avg_vol_20"): r["pm_vol_pct_adv"] = r["pm_volume"] / r["avg_vol_20"] * 100
         rows.append(r)
-    df = pd.DataFrame(rows); append("candidates.csv", df)
+    df = pd.DataFrame(rows); append("candidates.csv", df.reindex(columns=CAND_COLS))
     append("heartbeat.csv", pd.DataFrame([dict(ts=ts, attention_rows=len(att), candidates=len(df), with_premarket=int(df.get("pm_volume", pd.Series(dtype=float)).notna().sum()))]))
     nb = int((df.urval == "bench").sum()) if "urval" in df else 0
     print(f"OK: {len(att)} uppmärksamhetsrader, {len(df)} rader ({len(df)-nb} hype + {nb} jämförelsegrupp), {int(df['pm_volume'].notna().sum()) if 'pm_volume' in df else 0} med pre-market-data")
