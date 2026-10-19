@@ -6400,3 +6400,403 @@ ts,source,rank,ticker,name,mentions,upvotes,mentions_24h,rank_24h,extra
 2026-10-16T13:23:00,yahoo_most_actives,23,NKE,"Nike, Inc.",,,,,"{""chg"": 5.21247, ""vol"": 46357580, ""adv3m"": 32392259, ""mcap"": 55164366848}"
 2026-10-16T13:23:00,yahoo_most_actives,24,BMNR,"BitMine Immersion Technologies,",,,,,"{""chg"": 4.98877, ""vol"": 46390915, ""adv3m"": 38171498, ""mcap"": 14091368448}"
 2026-10-16T13:23:00,yahoo_most_actives,25,BAC,Bank of America Corporation,,,,,"{""chg"": 0.603233, ""vol"": 44837870, ""adv3m"": 35136518, ""mcap"": 361525116928}"
+2026-10-19T13:26:31,apewisdom,1,SPY,SPDR S&amp;P 500 ETF Trust,131.0,2711.0,53.0,1.0,
+2026-10-19T13:26:31,apewisdom,2,MU,Micron Technology,90.0,384.0,60.0,2.0,
+2026-10-19T13:26:31,apewisdom,3,QQQ,Invesco QQQ ETF,87.0,257.0,46.0,3.0,
+2026-10-19T13:26:31,apewisdom,4,DTE,DTE Energy,74.0,2752.0,23.0,10.0,
+2026-10-19T13:26:31,apewisdom,5,NBIS,Nebius Group,65.0,139.0,42.0,5.0,
+2026-10-19T13:26:31,apewisdom,6,CRWV,CoreWeave,47.0,142.0,38.0,6.0,
+2026-10-19T13:26:31,apewisdom,7,NVDA,NVIDIA,43.0,399.0,45.0,4.0,
+2026-10-19T13:26:31,apewisdom,8,AMD,AMD,39.0,53.0,29.0,9.0,
+2026-10-19T13:26:31,apewisdom,9,SOXL,Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share,38.0,56.0,17.0,16.0,
+2026-10-19T13:26:31,apewisdom,10,SNDK,Sandisk,38.0,106.0,30.0,8.0,
+2026-10-19T13:26:31,apewisdom,11,MSFT,Microsoft,33.0,532.0,22.0,12.0,
+2026-10-19T13:26:31,apewisdom,12,ASTS,AST SpaceMobile,30.0,97.0,21.0,14.0,
+2026-10-19T13:26:31,apewisdom,13,META,Meta Platforms (Facebook),28.0,427.0,19.0,15.0,
+2026-10-19T13:26:31,apewisdom,14,TSLA,Tesla,27.0,50.0,19.0,20.0,
+2026-10-19T13:26:31,apewisdom,15,GOOGL,Alphabet (Google),27.0,455.0,11.0,35.0,
+2026-10-19T13:26:31,apewisdom,16,AVGO,Broadcom,26.0,89.0,16.0,18.0,
+2026-10-19T13:26:31,apewisdom,17,SPCX,SpaceX,26.0,164.0,13.0,33.0,
+2026-10-19T13:26:31,apewisdom,18,AMZN,Amazon,24.0,471.0,14.0,19.0,
+2026-10-19T13:26:31,apewisdom,19,VOO,Vanguard S&amp;P 500 ETF,24.0,116.0,40.0,7.0,
+2026-10-19T13:26:31,apewisdom,20,RKLB,Rocket Lab USA,22.0,46.0,13.0,17.0,
+2026-10-19T13:26:31,apewisdom,21,IT,Gartner,21.0,195.0,7.0,48.0,
+2026-10-19T13:26:31,apewisdom,22,ET,Energy Transfer Partners,21.0,34.0,2.0,81.0,
+2026-10-19T13:26:31,apewisdom,23,IREN,Iris Energy,20.0,486.0,10.0,30.0,
+2026-10-19T13:26:31,apewisdom,24,APLD,Applied Blockchain,20.0,60.0,8.0,42.0,
+2026-10-19T13:26:31,apewisdom,25,AM,Antero Midstream,19.0,86.0,3.0,69.0,
+2026-10-19T13:26:31,apewisdom,26,EU,enCore Energy,17.0,59.0,22.0,13.0,
+2026-10-19T13:26:31,apewisdom,27,WDC,Western Digital,15.0,34.0,11.0,28.0,
+2026-10-19T13:26:31,apewisdom,28,TQQQ,ProShares Trust - ProShares UltraPro QQQ,15.0,2316.0,5.0,61.0,
+2026-10-19T13:26:31,apewisdom,29,GME,GameStop,15.0,65.0,14.0,26.0,
+2026-10-19T13:26:31,apewisdom,30,GOOG,Alphabet (Google),14.0,67.0,13.0,23.0,
+2026-10-19T13:26:31,apewisdom,31,VT,"Vanguard Group, Inc. - Vanguard Total World Stock ETF",13.0,55.0,11.0,24.0,
+2026-10-19T13:26:31,apewisdom,32,ORCL,Oracle,12.0,30.0,4.0,76.0,
+2026-10-19T13:26:31,apewisdom,33,SGOV,iShares Trust - iShares 0-3 Month Treasury Bond ETF,11.0,22.0,8.0,41.0,
+2026-10-19T13:26:31,apewisdom,34,IBKR,Interactive Brokers,10.0,20.0,1.0,341.0,
+2026-10-19T13:26:31,apewisdom,35,AAPL,Apple,9.0,313.0,8.0,44.0,
+2026-10-19T13:26:31,apewisdom,36,TSM,TSMC,9.0,20.0,7.0,46.0,
+2026-10-19T13:26:31,apewisdom,37,ES,Eversource Energy,9.0,22.0,2.0,101.0,
+2026-10-19T13:26:31,apewisdom,38,RR,Richtech Robotics,9.0,44.0,13.0,22.0,
+2026-10-19T13:26:31,apewisdom,39,MS,Morgan Stanley,8.0,544.0,2.0,103.0,
+2026-10-19T13:26:31,apewisdom,40,PLTR,Palantir,8.0,13.0,4.0,70.0,
+2026-10-19T13:26:31,apewisdom,41,SOXX,BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond,8.0,13.0,4.0,71.0,
+2026-10-19T13:26:31,apewisdom,42,YOU,CLEAR Secure,8.0,10.0,10.0,37.0,
+2026-10-19T13:26:31,apewisdom,43,TP,Ticketplus,8.0,19.0,11.0,43.0,
+2026-10-19T13:26:31,apewisdom,44,SO,Southern Company,7.0,7.0,1.0,216.0,
+2026-10-19T13:26:31,apewisdom,45,IQ,iQIYI,7.0,25.0,8.0,40.0,
+2026-10-19T13:26:31,apewisdom,46,AGI,Alamos Gold,7.0,21.0,7.0,27.0,
+2026-10-19T13:26:31,apewisdom,47,SMH,VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF,7.0,17.0,6.0,53.0,
+2026-10-19T13:26:31,apewisdom,48,GLD,SSgA SPDR Gold Shares,7.0,2308.0,1.0,479.0,
+2026-10-19T13:26:31,apewisdom,49,TLT,BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea,7.0,2300.0,12.0,25.0,
+2026-10-19T13:26:31,apewisdom,50,UP,Wheels Up,7.0,165.0,2.0,617.0,
+2026-10-19T13:26:31,apewisdom,51,API,Agora.io,7.0,22.0,5.0,75.0,
+2026-10-19T13:26:31,apewisdom,52,SMA,SmartStop Self Storage REIT,7.0,18.0,3.0,93.0,
+2026-10-19T13:26:31,apewisdom,53,MA,Mastercard,6.0,14.0,6.0,45.0,
+2026-10-19T13:26:31,apewisdom,54,ALL,Allstate,6.0,22.0,7.0,47.0,
+2026-10-19T13:26:31,apewisdom,55,JPM,JPMorgan Chase,6.0,6.0,1.0,229.0,
+2026-10-19T13:26:31,apewisdom,56,WTI,W&amp;T Offshore,6.0,11.0,1.0,338.0,
+2026-10-19T13:26:31,apewisdom,57,BE,Bloom Energy,6.0,61.0,6.0,52.0,
+2026-10-19T13:26:31,apewisdom,58,VTI,Vanguard Total Stock Market ETF,6.0,37.0,26.0,11.0,
+2026-10-19T13:26:31,apewisdom,59,CBRS,Cerebras Systems,6.0,11.0,5.0,64.0,
+2026-10-19T13:26:31,apewisdom,60,NFLX,Netflix,5.0,7.0,10.0,36.0,
+2026-10-19T13:26:31,apewisdom,61,ON,ON Semiconductor,5.0,22.0,2.0,105.0,
+2026-10-19T13:26:31,apewisdom,62,MRNA,Moderna,5.0,13.0,5.0,59.0,
+2026-10-19T13:26:31,apewisdom,63,JUST,Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF,5.0,10.0,2.0,463.0,
+2026-10-19T13:26:31,apewisdom,64,LOVE,LoveSac,5.0,15.0,1.0,566.0,
+2026-10-19T13:26:31,apewisdom,65,CIA,Citizens Inc,5.0,8.0,1.0,600.0,
+2026-10-19T13:26:31,apewisdom,66,HOOD,Robinhood,5.0,10.0,5.0,54.0,
+2026-10-19T13:26:31,apewisdom,67,TCRT,Alaunos Therapeutics,5.0,14.0,,707.0,
+2026-10-19T13:26:31,apewisdom,68,DC,Dakota Gold,5.0,9.0,5.0,62.0,
+2026-10-19T13:26:31,apewisdom,69,NKE,Nike,4.0,6.0,4.0,56.0,
+2026-10-19T13:26:31,apewisdom,70,VC,Visteon,4.0,32.0,1.0,265.0,
+2026-10-19T13:26:31,apewisdom,71,LULU,lululemon athletica,4.0,10.0,1.0,285.0,
+2026-10-19T13:26:31,apewisdom,72,GO,Grocery Outlet,4.0,12.0,1.0,342.0,
+2026-10-19T13:26:31,apewisdom,73,RTX,Raytheon Technologies,4.0,9.0,1.0,380.0,
+2026-10-19T13:26:31,apewisdom,74,NOK,Nokia,4.0,7.0,2.0,111.0,
+2026-10-19T13:26:31,apewisdom,75,CLF,Cleveland-Cliffs,4.0,7.0,1.0,415.0,
+2026-10-19T13:26:31,apewisdom,76,SCHD,Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF,4.0,17.0,11.0,29.0,
+2026-10-19T13:26:31,apewisdom,77,MAGA,ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF,4.0,-8.0,7.0,49.0,
+2026-10-19T13:26:31,apewisdom,78,MSTR,MicroStrategy,4.0,6.0,4.0,87.0,
+2026-10-19T13:26:31,apewisdom,79,LDI,loanDepot,4.0,7.0,,0.0,
+2026-10-19T13:26:31,apewisdom,80,HTZ,Hertz,4.0,82.0,1.0,656.0,
+2026-10-19T13:26:31,apewisdom,81,CD,Chindata,4.0,11.0,7.0,38.0,
+2026-10-19T13:26:31,apewisdom,82,LINK,Interlink Electronics,4.0,10.0,3.0,90.0,
+2026-10-19T13:26:31,apewisdom,83,LOT,Lotus Technology,4.0,6.0,5.0,63.0,
+2026-10-19T13:26:31,apewisdom,84,WMT,Walmart,3.0,5.0,2.0,94.0,
+2026-10-19T13:26:31,apewisdom,85,LLY,Eli Lilly,3.0,6.0,2.0,152.0,
+2026-10-19T13:26:31,apewisdom,86,CME,CME Group,3.0,4.0,2.0,100.0,
+2026-10-19T13:26:31,apewisdom,87,DOW,Dow,3.0,43.0,1.0,179.0,
+2026-10-19T13:26:31,apewisdom,88,ICE,Intercontinental Exchange,3.0,7.0,1.0,194.0,
+2026-10-19T13:26:31,apewisdom,89,PSA,Public Storage,3.0,-3.0,1.0,211.0,
+2026-10-19T13:26:31,apewisdom,90,VLO,Valero Energy,3.0,7.0,1.0,254.0,
+2026-10-19T13:26:31,apewisdom,91,VST,Vistra,3.0,1.0,2.0,107.0,
+2026-10-19T13:26:31,apewisdom,92,DELL,Dell,3.0,4.0,2.0,108.0,
+2026-10-19T13:26:31,apewisdom,93,CRWD,CrowdStrike,3.0,7.0,1.0,343.0,
+2026-10-19T13:26:31,apewisdom,94,SNAP,Snap,3.0,5.0,1.0,368.0,
+2026-10-19T13:26:31,apewisdom,95,OR,Osisko Gold Royalties,3.0,4.0,3.0,68.0,
+2026-10-19T13:26:31,apewisdom,96,USO,United States Commodity Funds LLC - United States Oil Fund,3.0,3.0,1.0,452.0,
+2026-10-19T13:26:31,apewisdom,97,WANT,Direxion Shares ETF Trust - Direxion Daily Consumer Discretionary Bull,3.0,7.0,1.0,462.0,
+2026-10-19T13:26:31,apewisdom,98,VXUS,"Vanguard Group, Inc. - Vanguard Total International Stock ETF",3.0,8.0,10.0,34.0,
+2026-10-19T13:26:31,apewisdom,99,DAX,Global X Funds - Global X DAX Germany ETF,3.0,6.0,1.0,490.0,
+2026-10-19T13:26:31,apewisdom,100,SOXS,Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share,3.0,5.0,1.0,523.0,
+2026-10-19T13:26:31,apewisdom,101,BBC,ETFis Series Trust I - Virtus LifeSci Biotech Clinical Trials ETF,3.0,26.0,1.0,550.0,
+2026-10-19T13:26:31,apewisdom,102,SLS,Sellas Life Sciences,3.0,2.0,1.0,119.0,
+2026-10-19T13:26:31,apewisdom,103,FOR,Forestar Group,3.0,32.0,2.0,123.0,
+2026-10-19T13:26:31,apewisdom,104,MP,MP Materials,3.0,4.0,2.0,124.0,
+2026-10-19T13:26:31,apewisdom,105,OG,Onion Global,3.0,11.0,2.0,125.0,
+2026-10-19T13:26:31,apewisdom,106,TIL,Instil Bio,3.0,12.0,1.0,674.0,
+2026-10-19T13:26:31,apewisdom,107,GLP,Global Partners LP,3.0,4.0,1.0,715.0,
+2026-10-19T13:26:31,apewisdom,108,DAY,Dayforce,3.0,-2.0,2.0,129.0,
+2026-10-19T13:26:31,apewisdom,109,AAOI,Applied Optoelectronics,3.0,6.0,11.0,31.0,
+2026-10-19T13:26:31,apewisdom,110,XYZ,Block,3.0,6.0,2.0,786.0,
+2026-10-19T13:26:31,apewisdom,111,VSXY,Victoria's Secret &amp; Co,3.0,8.0,,0.0,
+2026-10-19T13:26:31,apewisdom,112,INTC,Intel,2.0,4.0,10.0,32.0,
+2026-10-19T13:26:31,apewisdom,113,NOW,ServiceNow,2.0,66.0,2.0,78.0,
+2026-10-19T13:26:31,apewisdom,114,ULTA,ULTA Beauty,2.0,5.0,,0.0,
+2026-10-19T13:26:31,apewisdom,115,WH,Wyndham Hotels &amp; Resorts,2.0,10.0,1.0,260.0,
+2026-10-19T13:26:31,apewisdom,116,MRVL,Marvell Technology Group,2.0,5.0,8.0,39.0,
+2026-10-19T13:26:31,apewisdom,117,CC,Chemours,2.0,5.0,6.0,60.0,
+2026-10-19T13:26:31,apewisdom,118,TWO,Two Harbors Investment,2.0,25.0,1.0,361.0,
+2026-10-19T13:26:31,apewisdom,119,PBR,Petrobras,2.0,7.0,1.0,376.0,
+2026-10-19T13:26:31,apewisdom,120,BB,BlackBerry,2.0,6.0,1.0,427.0,
+2026-10-19T13:26:31,apewisdom,121,ATR,AptarGroup,2.0,11.0,2.0,112.0,
+2026-10-19T13:26:31,apewisdom,122,XLE,SSgA Active Trust - SSgA Energy Select Sector SPDR,2.0,6.0,2.0,82.0,
+2026-10-19T13:26:31,apewisdom,123,IG,Principal Exchange-Traded Funds - Principal Investment Grade Corporate,2.0,4.0,2.0,83.0,
+2026-10-19T13:26:31,apewisdom,124,DIA,SSgA Active Trust - SPDR Dow Jones Industrial Average ETF,2.0,2.0,,0.0,
+2026-10-19T13:26:31,apewisdom,125,XBI,SPDR Series Trust - SSgA SPDR Biotech,2.0,3.0,,0.0,
+2026-10-19T13:26:31,apewisdom,126,IWM,BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000,2.0,11.0,1.0,507.0,
+2026-10-19T13:26:31,apewisdom,127,AXTI,AXT Inc,2.0,3.0,1.0,585.0,
+2026-10-19T13:26:31,apewisdom,128,CAN,Canaan,2.0,6.0,2.0,89.0,
+2026-10-19T13:26:31,apewisdom,129,UPLD,Upland Software,2.0,3.0,,0.0,
+2026-10-19T13:26:31,apewisdom,130,BROS,Dutch Bros,2.0,3.0,1.0,626.0,
+2026-10-19T13:26:31,apewisdom,131,ANY,Sphere 3D,2.0,17.0,1.0,636.0,
+2026-10-19T13:26:31,apewisdom,132,DNA,Ginkgo Bioworks,2.0,4.0,,641.0,
+2026-10-19T13:26:31,apewisdom,133,ARR,ARMOUR Residential REIT,2.0,6.0,1.0,689.0,
+2026-10-19T13:26:31,apewisdom,134,EE,Excelerate Energy,2.0,3.0,1.0,704.0,
+2026-10-19T13:26:31,apewisdom,135,PR,Permian Resources,2.0,13.0,1.0,732.0,
+2026-10-19T13:26:31,apewisdom,136,TE,T1 Energy,2.0,3.0,2.0,132.0,
+2026-10-19T13:26:31,apewisdom,137,XLAB,Exascale Labs Holdings,2.0,3.0,,828.0,
+2026-10-19T13:26:31,apewisdom,138,V,Visa,1.0,1.0,1.0,134.0,
+2026-10-19T13:26:31,apewisdom,139,CMC,Commercial Metals Company,1.0,0.0,1.0,135.0,
+2026-10-19T13:26:31,apewisdom,140,JNJ,Johnson & Johnson,1.0,2.0,1.0,136.0,
+2026-10-19T13:26:31,apewisdom,141,PG,Procter & Gamble,1.0,1.0,1.0,137.0,
+2026-10-19T13:26:31,apewisdom,142,HD,Home Depot,1.0,2.0,1.0,139.0,
+2026-10-19T13:26:31,apewisdom,143,KO,Coca-Cola,1.0,1.0,1.0,140.0,
+2026-10-19T13:26:31,apewisdom,144,DIS,Walt Disney,1.0,1.0,1.0,141.0,
+2026-10-19T13:26:31,apewisdom,145,PEP,Pepsico,1.0,2.0,1.0,142.0,
+2026-10-19T13:26:31,apewisdom,146,TM,Toyota,1.0,1.0,1.0,144.0,
+2026-10-19T13:26:31,apewisdom,147,BA,Boeing,1.0,1.0,1.0,145.0,
+2026-10-19T13:26:31,apewisdom,148,ADBE,Adobe,1.0,1.0,1.0,146.0,
+2026-10-19T13:26:31,apewisdom,149,SAP,SAP,1.0,1.0,2.0,95.0,
+2026-10-19T13:26:31,apewisdom,150,MCD,McDonald,1.0,3.0,1.0,147.0,
+2026-10-19T13:26:31,apewisdom,151,NVO,Novo Nordisk,1.0,1.0,1.0,148.0,
+2026-10-19T13:26:31,apewisdom,152,COST,Costco,1.0,3.0,1.0,149.0,
+2026-10-19T13:26:31,apewisdom,153,MDT,Medtronic,1.0,0.0,,153.0,
+2026-10-19T13:26:31,apewisdom,154,ABBV,AbbVie,1.0,1.0,1.0,150.0,
+2026-10-19T13:26:31,apewisdom,155,IBM,IBM,1.0,3.0,2.0,96.0,
+2026-10-19T13:26:31,apewisdom,156,AMGN,Amgen,1.0,1.0,1.0,153.0,
+2026-10-19T13:26:31,apewisdom,157,TXN,Texas Instruments,1.0,3.0,1.0,154.0,
+2026-10-19T13:26:31,apewisdom,158,LMT,Lockheed Martin,1.0,1.0,1.0,155.0,
+2026-10-19T13:26:31,apewisdom,159,BP,BP,1.0,1.0,1.0,156.0,
+2026-10-19T13:26:31,apewisdom,160,CHTR,Charter Communications,1.0,1.0,3.0,77.0,
+2026-10-19T13:26:31,apewisdom,161,ALK,Alaska Airlines,1.0,1.0,1.0,159.0,
+2026-10-19T13:26:31,apewisdom,162,MO,Altria Group,1.0,1.0,2.0,97.0,
+2026-10-19T13:26:31,apewisdom,163,AXP,American Express,1.0,1.0,1.0,160.0,
+2026-10-19T13:26:31,apewisdom,164,AMAT,Applied Materials,1.0,0.0,1.0,98.0,
+2026-10-19T13:26:31,apewisdom,165,ANET,Arista Networks,1.0,3.0,1.0,162.0,
+2026-10-19T13:26:31,apewisdom,166,BR,Broadridge Financial Solutions,1.0,4.0,1.0,99.0,
+2026-10-19T13:26:31,apewisdom,167,CBOE,Cboe,1.0,6.0,1.0,165.0,
+2026-10-19T13:26:31,apewisdom,168,CE,Celanese,1.0,-1.0,1.0,166.0,
+2026-10-19T13:26:31,apewisdom,169,CF,CF Industries,1.0,-1.0,1.0,167.0,
+2026-10-19T13:26:31,apewisdom,170,CLX,Clorox,1.0,1.0,1.0,169.0,
+2026-10-19T13:26:31,apewisdom,171,CL,Colgate-Palmolive,1.0,3.0,,170.0,
+2026-10-19T13:26:31,apewisdom,172,COP,ConocoPhillips,1.0,1.0,,171.0,
+2026-10-19T13:26:31,apewisdom,173,ED,Consolidated Edison,1.0,1.0,1.0,172.0,
+2026-10-19T13:26:31,apewisdom,174,GLW,Corning,1.0,1.0,2.0,173.0,
+2026-10-19T13:26:31,apewisdom,175,EW,Edwards Lifesciences,1.0,1.0,1.0,181.0,
+2026-10-19T13:26:31,apewisdom,176,FOX,Fox Corporation,1.0,5.0,1.0,184.0,
+2026-10-19T13:26:31,apewisdom,177,GPS,Gap Inc.,1.0,0.0,1.0,185.0,
+2026-10-19T13:26:31,apewisdom,178,GD,General Dynamics,1.0,1.0,1.0,186.0,
+2026-10-19T13:26:31,apewisdom,179,GE,General Electric,1.0,2.0,1.0,187.0,
+2026-10-19T13:26:31,apewisdom,180,GM,General Motors,1.0,1.0,1.0,189.0,
+2026-10-19T13:26:31,apewisdom,181,GL,Globe Life,1.0,6.0,1.0,190.0,
+2026-10-19T13:26:31,apewisdom,182,GS,Goldman Sachs,1.0,1.0,,191.0,
+2026-10-19T13:26:31,apewisdom,183,HAL,Halliburton,1.0,11.0,1.0,192.0,
+2026-10-19T13:26:31,apewisdom,184,HAS,Hasbro,1.0,2.0,1.0,193.0,
+2026-10-19T13:26:31,apewisdom,185,HPE,Hewlett Packard Enterprise,1.0,1.0,5.0,55.0,
+2026-10-19T13:26:31,apewisdom,186,IP,International Paper,1.0,62.0,4.0,65.0,
+2026-10-19T13:26:31,apewisdom,187,IRM,Iron Mountain,1.0,6.0,1.0,195.0,
+2026-10-19T13:26:31,apewisdom,188,KMB,Kimberly-Clark,1.0,1.0,,197.0,
+2026-10-19T13:26:31,apewisdom,189,KSS,Kohl's,1.0,8.0,,206.0,
+2026-10-19T13:26:31,apewisdom,190,KHC,Kraft Heinz,1.0,4.0,1.0,199.0,
+2026-10-19T13:26:31,apewisdom,191,LRCX,Lam Research,1.0,1.0,1.0,200.0,
+2026-10-19T13:26:31,apewisdom,192,LW,Lamb Weston,1.0,-1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,193,L,Loews Corporation,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,194,MPC,Marathon Petroleum,1.0,1.0,1.0,202.0,
+2026-10-19T13:26:31,apewisdom,195,MET,MetLife,1.0,3.0,1.0,204.0,
+2026-10-19T13:26:31,apewisdom,196,MSCI,MSCI,1.0,1.0,,205.0,
+2026-10-19T13:26:31,apewisdom,197,NOV,National Oilwell Varco,1.0,2.0,1.0,206.0,
+2026-10-19T13:26:31,apewisdom,198,NEM,Newmont,1.0,1.0,,207.0,
+2026-10-19T13:26:31,apewisdom,199,NOC,Northrop Grumman,1.0,1.0,1.0,208.0,
+2026-10-19T13:26:31,apewisdom,200,OXY,Occidental Petroleum,1.0,1.0,1.0,210.0,
+2026-10-19T13:26:31,apewisdom,201,QCOM,QUALCOMM,1.0,3.0,1.0,212.0,
+2026-10-19T13:26:31,apewisdom,202,RMD,ResMed,1.0,-1.0,1.0,211.0,
+2026-10-19T13:26:31,apewisdom,203,ROST,Ross Stores,1.0,2.0,1.0,216.0,
+2026-10-19T13:26:31,apewisdom,204,LUV,Southwest Airlines,1.0,1.0,1.0,217.0,
+2026-10-19T13:26:31,apewisdom,205,SBUX,Starbucks,1.0,1.0,1.0,218.0,
+2026-10-19T13:26:31,apewisdom,206,TROW,T. Rowe Price,1.0,1.0,1.0,220.0,
+2026-10-19T13:26:31,apewisdom,207,TTWO,Take 2 Interactive,1.0,2.0,1.0,221.0,
+2026-10-19T13:26:31,apewisdom,208,TJX,TJX Companies,1.0,2.0,1.0,222.0,
+2026-10-19T13:26:31,apewisdom,209,UA,Under Armour,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,210,UPS,United Parcel Service,1.0,-1.0,1.0,225.0,
+2026-10-19T13:26:31,apewisdom,211,WAB,Wabtec,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,212,WAT,Waters Corporation,1.0,1.0,,226.0,
+2026-10-19T13:26:31,apewisdom,213,WU,Western Union,1.0,0.0,,0.0,
+2026-10-19T13:26:31,apewisdom,214,UNH,UnitedHealth,1.0,3.0,1.0,230.0,
+2026-10-19T13:26:31,apewisdom,215,XOM,Exxon Mobil,1.0,0.0,1.0,231.0,
+2026-10-19T13:26:31,apewisdom,216,VZ,Verizon,1.0,1.0,1.0,232.0,
+2026-10-19T13:26:31,apewisdom,217,MRK,Merck,1.0,4.0,1.0,233.0,
+2026-10-19T13:26:31,apewisdom,218,CVX,Chevron,1.0,3.0,,234.0,
+2026-10-19T13:26:31,apewisdom,219,WFC,Wells Fargo,1.0,1.0,1.0,235.0,
+2026-10-19T13:26:31,apewisdom,220,CRM,Salesforce,1.0,1.0,1.0,236.0,
+2026-10-19T13:26:31,apewisdom,221,AIG,American International Group,1.0,0.0,1.0,238.0,
+2026-10-19T13:26:31,apewisdom,222,BK,Bank of New York Mellon,1.0,1.0,1.0,239.0,
+2026-10-19T13:26:31,apewisdom,223,CCL,Carnival Cruise Line,1.0,0.0,1.0,240.0,
+2026-10-19T13:26:31,apewisdom,224,CB,Chubb,1.0,1.0,1.0,242.0,
+2026-10-19T13:26:31,apewisdom,225,COO,Cooper Companies,1.0,10.0,,0.0,
+2026-10-19T13:26:31,apewisdom,226,RE,Everest Re,1.0,2.0,3.0,102.0,
+2026-10-19T13:26:31,apewisdom,227,FDX,FedEx,1.0,1.0,,246.0,
+2026-10-19T13:26:31,apewisdom,228,F,Ford,1.0,1.0,1.0,247.0,
+2026-10-19T13:26:31,apewisdom,229,IR,Ingersoll Rand,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,230,ISRG,Intuitive Surgical,1.0,1.0,1.0,248.0,
+2026-10-19T13:26:31,apewisdom,231,PNW,Pinnacle West Capital,1.0,6.0,,0.0,
+2026-10-19T13:26:31,apewisdom,232,PEG,PSEG,1.0,6.0,1.0,249.0,
+2026-10-19T13:26:31,apewisdom,233,RL,Ralph Lauren,1.0,1.0,1.0,250.0,
+2026-10-19T13:26:31,apewisdom,234,STX,Seagate Technology,1.0,9.0,4.0,66.0,
+2026-10-19T13:26:31,apewisdom,235,STT,State Street Corporation,1.0,2.0,,0.0,
+2026-10-19T13:26:31,apewisdom,236,TEL,TE Connectivity,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,237,USB,U.S. Bancorp,1.0,1.0,,252.0,
+2026-10-19T13:26:31,apewisdom,238,UAL,United Airlines Holdings,1.0,1.0,1.0,253.0,
+2026-10-19T13:26:31,apewisdom,239,WM,Waste Management,1.0,1.0,1.0,255.0,
+2026-10-19T13:26:31,apewisdom,240,WELL,Welltower,1.0,5.0,1.0,256.0,
+2026-10-19T13:26:31,apewisdom,241,YUM,Yum! Brands,1.0,1.0,1.0,257.0,
+2026-10-19T13:26:31,apewisdom,242,BABA,Alibaba,1.0,1.0,1.0,257.0,
+2026-10-19T13:26:31,apewisdom,243,ASML,ASML,1.0,7.0,6.0,67.0,
+2026-10-19T13:26:31,apewisdom,244,TD,Toronto Dominion Bank,1.0,2.0,1.0,258.0,
+2026-10-19T13:26:31,apewisdom,245,MT,ArcelorMittal,1.0,0.0,1.0,259.0,
+2026-10-19T13:26:31,apewisdom,246,DB,Deutsche Bank,1.0,1.0,5.0,57.0,
+2026-10-19T13:26:31,apewisdom,247,WF,Woori Financial Group,1.0,-1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,248,XP,XP Inc.,1.0,3.0,1.0,262.0,
+2026-10-19T13:26:31,apewisdom,249,WEN,Wendy’s Company,1.0,1.0,1.0,260.0,
+2026-10-19T13:26:31,apewisdom,250,WB,Weibo,1.0,1.0,5.0,58.0,
+2026-10-19T13:26:31,apewisdom,251,VG,Vonage Holdings Corp.,1.0,1.0,1.0,264.0,
+2026-10-19T13:26:31,apewisdom,252,VSAT,ViaSat,1.0,-1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,253,RARE,Ultragenyx,1.0,1.0,1.0,266.0,
+2026-10-19T13:26:31,apewisdom,254,TWST,Twist Bioscience,1.0,4.0,1.0,267.0,
+2026-10-19T13:26:31,apewisdom,255,TTD,The Trade Desk,1.0,1.0,1.0,268.0,
+2026-10-19T13:26:31,apewisdom,256,REAL,The RealReal,1.0,0.0,1.0,269.0,
+2026-10-19T13:26:31,apewisdom,257,GT,Goodyear,1.0,1.0,1.0,270.0,
+2026-10-19T13:26:31,apewisdom,258,SYBX,Synlogic,1.0,1.0,,266.0,
+2026-10-19T13:26:31,apewisdom,259,SMCI,Supermicro,1.0,2.0,3.0,104.0,
+2026-10-19T13:26:31,apewisdom,260,RUN,Sunrun,1.0,2.0,,286.0,
+2026-10-19T13:26:31,apewisdom,261,SPT,Sprout Social,1.0,0.0,,0.0,
+2026-10-19T13:26:31,apewisdom,262,SLM,Sallie Mae,1.0,2.0,,0.0,
+2026-10-19T13:26:31,apewisdom,263,SMTC,Semtech,1.0,2.0,1.0,274.0,
+2026-10-19T13:26:31,apewisdom,264,ROKU,Roku,1.0,3.0,,268.0,
+2026-10-19T13:26:31,apewisdom,265,RIOT,Riot Blockchain,1.0,1.0,,307.0,
+2026-10-19T13:26:31,apewisdom,266,PS,Pluralsight,1.0,6.0,2.0,276.0,
+2026-10-19T13:26:31,apewisdom,267,PAYS,Paysign,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,268,NICE,NICE,1.0,2.0,1.0,279.0,
+2026-10-19T13:26:31,apewisdom,269,MELI,MercadoLibre,1.0,4.0,1.0,281.0,
+2026-10-19T13:26:31,apewisdom,270,LITE,Lumentum,1.0,1.0,1.0,284.0,
+2026-10-19T13:26:31,apewisdom,271,LXRX,Lexicon Pharmaceuticals,1.0,1.0,,0.0,
+2026-10-19T13:26:31,apewisdom,272,TREE,LendingTree,1.0,1.0,1.0,286.0,
+2026-10-19T13:26:31,apewisdom,273,KTOS,Kratos Defense &amp; Security Solutions,1.0,2.0,1.0,287.0,
+2026-10-19T13:26:31,apewisdom,274,KOPN,Kopin Corporation,1.0,2.0,1.0,284.0,
+2026-10-19T13:26:31,apewisdom,275,JBLU,Jetblue Airways,1.0,1.0,1.0,289.0,
+2026-10-19T13:26:31,apewisdom,276,IOVA,Iovance Biotherapeutics,1.0,1.0,1.0,290.0,
+2026-10-19T13:26:31,apewisdom,277,GNTX,Gentex,1.0,1.0,1.0,292.0,
+2026-10-19T13:26:31,apewisdom,278,FSLR,First Solar,1.0,21.0,1.0,294.0,
+2026-10-19T13:26:31,apewisdom,279,COHR,Coherent,1.0,1.0,2.0,106.0,
+2026-10-19T13:26:31,apewisdom,280,CELH,Celsius Holdings,1.0,-1.0,1.0,297.0,
+2026-10-19T13:26:31,apewisdom,281,TEAM,Atlassian,1.0,2.0,1.0,299.0,
+2026-10-19T13:26:31,apewisdom,282,AMKR,Amkor Technology,1.0,1.0,1.0,300.0,
+2026-10-19T13:26:31,apewisdom,283,AGNC,AGNC Investment,1.0,1.0,1.0,302.0,
+2026-10-19T13:26:31,apewisdom,284,AVAV,AeroVironment,1.0,1.0,3.0,79.0,
+2026-10-19T13:26:31,apewisdom,285,PRK,Park National Corp,1.0,1.0,,304.0,
+2026-10-19T13:26:31,apewisdom,286,NG,NovaGold Resources,1.0,1.0,1.0,305.0,
+2026-10-19T13:26:31,apewisdom,287,SIM,Grupo Simec,1.0,14.0,,0.0,
+2026-10-19T13:26:31,apewisdom,288,XXII,22nd Century Group,1.0,1.0,,306.0,
+2026-10-19T13:26:31,apewisdom,289,SPCE,Virgin Galactic,1.0,0.0,1.0,307.0,
+2026-10-19T13:26:31,apewisdom,290,ACH,Aluminum Corporation of China,1.0,1.0,,323.0,
+2026-10-19T13:26:31,apewisdom,291,BRO,Brown &amp; Brown,1.0,1.0,,311.0,
+2026-10-19T13:26:31,apewisdom,292,BC,Brunswick Corporation,1.0,1.0,1.0,312.0,
+2026-10-19T13:26:31,apewisdom,293,CBT,Cabot Corporation,1.0,2.0,1.0,313.0,
+2026-10-19T13:26:31,apewisdom,294,DAR,Darling Ingredients,1.0,1.0,1.0,316.0,
+2026-10-19T13:26:31,apewisdom,295,DECK,Deckers Brands,1.0,1.0,1.0,317.0,
+2026-10-19T13:26:31,apewisdom,296,DEO,Diageo,1.0,1.0,1.0,318.0,
+2026-10-19T13:26:31,apewisdom,297,EC,Ecopetrol,1.0,4.0,,0.0,
+2026-10-19T13:26:31,apewisdom,298,HE,Hawaiian Electric Industries,1.0,2.0,2.0,109.0,
+2026-10-19T13:26:31,apewisdom,299,HR,Healthcare Realty,1.0,0.0,1.0,322.0,
+2026-10-19T13:26:31,apewisdom,300,HL,Hecla Mining,1.0,2.0,6.0,51.0,
+2026-10-19T13:26:31,stocktwits,1,CLF,Cleveland-Cliffs Inc,,,,,"{""watchlist"": 32861, ""exch"": ""NYSE""}"
+2026-10-19T13:26:31,stocktwits,2,NBIS,Nebius Group N.V. ,,,,,"{""watchlist"": 54465, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,3,CRWV,CoreWeave Inc,,,,,"{""watchlist"": 51718, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,4,DRTS,ALPHA TAU MEDICAL LTD,,,,,"{""watchlist"": 3402, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,5,XE,X-Energy Inc,,,,,"{""watchlist"": 4012, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,6,SLS,SELLAS Life Sciences Group Inc,,,,,"{""watchlist"": 62497, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,7,OCUL,Ocular Therapeutix Inc,,,,,"{""watchlist"": 12261, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,8,DX,"Dynex Capital, Inc.",,,,,"{""watchlist"": 2432, ""exch"": ""NYSE""}"
+2026-10-19T13:26:31,stocktwits,9,USDCAD,US Dollar / Canadian Dollar,,,,,"{""watchlist"": 11164, ""exch"": ""FX""}"
+2026-10-19T13:26:31,stocktwits,10,DDOG,Datadog Inc,,,,,"{""watchlist"": 25888, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,11,DJIA,Global X Dow 30 Covered Call ETF,,,,,"{""watchlist"": 84329, ""exch"": ""NYSEArca""}"
+2026-10-19T13:26:31,stocktwits,12,XBI,SPDR S&P Biotech ETF,,,,,"{""watchlist"": 29148, ""exch"": ""NYSEArca""}"
+2026-10-19T13:26:31,stocktwits,13,RIOT,Riot Platforms Inc,,,,,"{""watchlist"": 129927, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,14,PYPL,PayPal Holdings Inc,,,,,"{""watchlist"": 166312, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,15,SOXL,Direxion Daily Semiconductor Bull 3X Shares,,,,,"{""watchlist"": 40995, ""exch"": ""NYSEArca""}"
+2026-10-19T13:26:31,stocktwits,16,PENG,Penguin Solutions Inc.,,,,,"{""watchlist"": 4640, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,17,CRMD,CorMedix Inc,,,,,"{""watchlist"": 23545, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,18,ABVX,Abivax - ADR,,,,,"{""watchlist"": 2816, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,19,ASTS,AST SpaceMobile Inc,,,,,"{""watchlist"": 72290, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,20,ALOY,REalloys Inc.,,,,,"{""watchlist"": 14386, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,21,INTC,Intel Corp,,,,,"{""watchlist"": 209864, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,22,FLY,Firefly Aerospace Inc.,,,,,"{""watchlist"": 9507, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,23,APLD,Applied Digital Corporation,,,,,"{""watchlist"": 48045, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,24,SOXX,iShares Semiconductor ETF,,,,,"{""watchlist"": 11247, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,25,IBB,iShares Biotechnology ETF,,,,,"{""watchlist"": 23682, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,26,CSIQ,Canadian Solar Inc,,,,,"{""watchlist"": 14840, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,27,MLTX,MoonLake Immunotherapeutics,,,,,"{""watchlist"": 6558, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,stocktwits,28,DIS,Walt Disney Co,,,,,"{""watchlist"": 289898, ""exch"": ""NYSE""}"
+2026-10-19T13:26:31,stocktwits,29,HIMS,Hims & Hers Health Inc,,,,,"{""watchlist"": 57650, ""exch"": ""NYSE""}"
+2026-10-19T13:26:31,stocktwits,30,AMZN,Amazon.com Inc,,,,,"{""watchlist"": 707297, ""exch"": ""NASDAQ""}"
+2026-10-19T13:26:31,yahoo_trending,1,INTC,,,,,,
+2026-10-19T13:26:31,yahoo_trending,2,AVGO,,,,,,
+2026-10-19T13:26:31,yahoo_trending,3,CLF,,,,,,
+2026-10-19T13:26:31,yahoo_trending,4,IRON,,,,,,
+2026-10-19T13:26:31,yahoo_trending,5,XLAB,,,,,,
+2026-10-19T13:26:31,yahoo_trending,6,EYPT,,,,,,
+2026-10-19T13:26:31,yahoo_trending,7,NBIS,,,,,,
+2026-10-19T13:26:31,yahoo_trending,8,CRWV,,,,,,
+2026-10-19T13:26:31,yahoo_trending,9,SLN,,,,,,
+2026-10-19T13:26:31,yahoo_trending,10,APLD,,,,,,
+2026-10-19T13:26:31,yahoo_trending,11,SAFX,,,,,,
+2026-10-19T13:26:31,yahoo_trending,12,AMZN,,,,,,
+2026-10-19T13:26:31,yahoo_trending,13,FITB,,,,,,
+2026-10-19T13:26:31,yahoo_trending,14,CRGY,,,,,,
+2026-10-19T13:26:31,yahoo_trending,15,SOXL,,,,,,
+2026-10-19T13:26:31,yahoo_trending,16,ABVX,,,,,,
+2026-10-19T13:26:31,yahoo_trending,17,DX,,,,,,
+2026-10-19T13:26:31,yahoo_trending,18,XE,,,,,,
+2026-10-19T13:26:31,yahoo_trending,19,RCAT,,,,,,
+2026-10-19T13:26:31,yahoo_trending,20,MANE,,,,,,
+2026-10-19T13:26:31,yahoo_day_gainers,1,CRGY,Crescent Energy Company,,,,,"{""chg"": 10.0719, ""vol"": 22337914, ""adv3m"": 7431823, ""mcap"": 5417160704}"
+2026-10-19T13:26:31,yahoo_day_gainers,2,PAYP,PayPay Corporation - American D,,,,,"{""chg"": 6.994204, ""vol"": 1173135, ""adv3m"": 773729, ""mcap"": 10617604096}"
+2026-10-19T13:26:31,yahoo_day_gainers,3,MTDR,Matador Resources Company,,,,,"{""chg"": 6.97415, ""vol"": 1939641, ""adv3m"": 1892442, ""mcap"": 7118342656}"
+2026-10-19T13:26:31,yahoo_day_gainers,4,AR,Antero Resources Corporation,,,,,"{""chg"": 6.06477, ""vol"": 5205352, ""adv3m"": 4031909, ""mcap"": 11882518528}"
+2026-10-19T13:26:31,yahoo_day_gainers,5,NOG,"Northern Oil and Gas, Inc.",,,,,"{""chg"": 5.47573, ""vol"": 1691832, ""adv3m"": 2234385, ""mcap"": 2893874176}"
+2026-10-19T13:26:31,yahoo_day_gainers,6,SM,SM Energy Company,,,,,"{""chg"": 5.27718, ""vol"": 2751729, ""adv3m"": 3627557, ""mcap"": 9395235840}"
+2026-10-19T13:26:31,yahoo_day_gainers,7,OVV,Ovintiv Inc. (DE),,,,,"{""chg"": 4.83896, ""vol"": 3553488, ""adv3m"": 3373304, ""mcap"": 19176679424}"
+2026-10-19T13:26:31,yahoo_day_gainers,8,MUR,Murphy Oil Corporation,,,,,"{""chg"": 4.74279, ""vol"": 1531764, ""adv3m"": 1684531, ""mcap"": 5983411200}"
+2026-10-19T13:26:31,yahoo_day_gainers,9,TALO,"Talos Energy, Inc.",,,,,"{""chg"": 4.65254, ""vol"": 6220972, ""adv3m"": 2328545, ""mcap"": 2966976512}"
+2026-10-19T13:26:31,yahoo_day_gainers,10,EQNR,Equinor ASA,,,,,"{""chg"": 4.58593, ""vol"": 4444043, ""adv3m"": 3577168, ""mcap"": 111268208640}"
+2026-10-19T13:26:31,yahoo_day_gainers,11,FMX,Fomento Economico Mexicano S.A.,,,,,"{""chg"": 4.52104, ""vol"": 1532077, ""adv3m"": 469184, ""mcap"": 43082579968}"
+2026-10-19T13:26:31,yahoo_day_gainers,12,DNOW,DNOW Inc.,,,,,"{""chg"": 4.39414, ""vol"": 4242196, ""adv3m"": 2372193, ""mcap"": 2834722816}"
+2026-10-19T13:26:31,yahoo_day_gainers,13,TRGP,"Targa Resources, Inc.",,,,,"{""chg"": 4.37091, ""vol"": 1110739, ""adv3m"": 1175064, ""mcap"": 63235706880}"
+2026-10-19T13:26:31,yahoo_day_gainers,14,VET,Vermilion Energy Inc.,,,,,"{""chg"": 4.34783, ""vol"": 1205926, ""adv3m"": 1441214, ""mcap"": 2016960000}"
+2026-10-19T13:26:31,yahoo_day_gainers,15,RRC,Range Resources Corporation,,,,,"{""chg"": 4.34573, ""vol"": 2474251, ""adv3m"": 2720125, ""mcap"": 10099629056}"
+2026-10-19T13:26:31,yahoo_day_gainers,16,FANG,"Diamondback Energy, Inc.",,,,,"{""chg"": 4.2689114, ""vol"": 2573298, ""adv3m"": 2400703, ""mcap"": 57110032384}"
+2026-10-19T13:26:31,yahoo_day_gainers,17,EOG,"EOG Resources, Inc.",,,,,"{""chg"": 4.22822, ""vol"": 5298897, ""adv3m"": 3026901, ""mcap"": 82880856064}"
+2026-10-19T13:26:31,yahoo_day_gainers,18,KMI,"Kinder Morgan, Inc.",,,,,"{""chg"": 4.20476, ""vol"": 16945200, ""adv3m"": 11695095, ""mcap"": 76156633088}"
+2026-10-19T13:26:31,yahoo_day_gainers,19,CHRD,Chord Energy Corporation,,,,,"{""chg"": 4.2000914, ""vol"": 808997, ""adv3m"": 714317, ""mcap"": 8454103040}"
+2026-10-19T13:26:31,yahoo_day_gainers,20,PR,Permian Resources Corporation,,,,,"{""chg"": 4.15078, ""vol"": 8613928, ""adv3m"": 9515909, ""mcap"": 20595527680}"
+2026-10-19T13:26:31,yahoo_day_gainers,21,DTM,"DT Midstream, Inc.",,,,,"{""chg"": 4.09057, ""vol"": 1312685, ""adv3m"": 948798, ""mcap"": 12616231936}"
+2026-10-19T13:26:31,yahoo_day_gainers,22,APA,APA Corporation,,,,,"{""chg"": 4.065217, ""vol"": 6321387, ""adv3m"": 5560406, ""mcap"": 17219778560}"
+2026-10-19T13:26:31,yahoo_day_gainers,23,NOC,Northrop Grumman Corporation,,,,,"{""chg"": 4.04899, ""vol"": 1311209, ""adv3m"": 863423, ""mcap"": 73852878848}"
+2026-10-19T13:26:31,yahoo_day_gainers,24,PBA,Pembina Pipeline Corp.,,,,,"{""chg"": 3.96348, ""vol"": 1093089, ""adv3m"": 996698, ""mcap"": 29135904768}"
+2026-10-19T13:26:31,yahoo_day_gainers,25,PRMB,Primo Brands Corporation,,,,,"{""chg"": 3.89884, ""vol"": 6366319, ""adv3m"": 4339471, ""mcap"": 7137529856}"
+2026-10-19T13:26:31,yahoo_most_actives,1,INTC,Intel Corporation,,,,,"{""chg"": -5.787988, ""vol"": 123003084, ""adv3m"": 106975429, ""mcap"": 474956529664}"
+2026-10-19T13:26:31,yahoo_most_actives,2,NVDA,NVIDIA Corporation,,,,,"{""chg"": -1.4270546, ""vol"": 121252522, ""adv3m"": 118505879, ""mcap"": 5170596937728}"
+2026-10-19T13:26:31,yahoo_most_actives,3,CCC,CCC Intelligent Solutions Holdi,,,,,"{""chg"": -0.26212296, ""vol"": 105678546, ""adv3m"": 17566543, ""mcap"": 4482249728}"
+2026-10-19T13:26:31,yahoo_most_actives,4,CRWV,"CoreWeave, Inc.",,,,,"{""chg"": -11.909891, ""vol"": 5177760, ""adv3m"": 32270095, ""mcap"": 33858830336}"
+2026-10-19T13:26:31,yahoo_most_actives,5,SPCX,Space Exploration Technologies ,,,,,"{""chg"": -1.7426971, ""vol"": 88552887, ""adv3m"": 94897895, ""mcap"": 1924935319552}"
+2026-10-19T13:26:31,yahoo_most_actives,6,NOK,Nokia Corporation Sponsored,,,,,"{""chg"": -4.4932, ""vol"": 72610848, ""adv3m"": 81195831, ""mcap"": 51171614720}"
+2026-10-19T13:26:31,yahoo_most_actives,7,IREN,IREN LIMITED,,,,,"{""chg"": -11.187889, ""vol"": 68632587, ""adv3m"": 45394264, ""mcap"": 10635642880}"
+2026-10-19T13:26:31,yahoo_most_actives,8,OPEN,Opendoor Technologies Inc,,,,,"{""chg"": -8.836204, ""vol"": 65292972, ""adv3m"": 39529237, ""mcap"": 2053857664}"
+2026-10-19T13:26:31,yahoo_most_actives,9,BAC,Bank of America Corporation,,,,,"{""chg"": -0.909093, ""vol"": 64157235, ""adv3m"": 35437860, ""mcap"": 358238519296}"
+2026-10-19T13:26:31,yahoo_most_actives,10,TSLA,"Tesla, Inc.",,,,,"{""chg"": -2.1300082, ""vol"": 61706132, ""adv3m"": 37767054, ""mcap"": 1400983519232}"
+2026-10-19T13:26:31,yahoo_most_actives,11,AAPL,Apple Inc.,,,,,"{""chg"": 0.4268981, ""vol"": 59946368, ""adv3m"": 44451085, ""mcap"": 5012516765696}"
+2026-10-19T13:26:31,yahoo_most_actives,12,SOFI,"SoFi Technologies, Inc.",,,,,"{""chg"": -3.5785284, ""vol"": 59575998, ""adv3m"": 53339235, ""mcap"": 18792347648}"
+2026-10-19T13:26:31,yahoo_most_actives,13,WULF,TeraWulf Inc.,,,,,"{""chg"": -7.4484916, ""vol"": 55789618, ""adv3m"": 32063057, ""mcap"": 5827954176}"
+2026-10-19T13:26:31,yahoo_most_actives,14,T,AT&T Inc.,,,,,"{""chg"": -0.255317, ""vol"": 51568732, ""adv3m"": 48327276, ""mcap"": 160619921408}"
+2026-10-19T13:26:31,yahoo_most_actives,15,GRAB,Grab Holdings Limited,,,,,"{""chg"": -1.9999981, ""vol"": 52411760, ""adv3m"": 57861714, ""mcap"": 12028428288}"
+2026-10-19T13:26:31,yahoo_most_actives,16,RIG,Transocean Ltd (Switzerland),,,,,"{""chg"": 1.99636, ""vol"": 45894274, ""adv3m"": 42174787, ""mcap"": 6276866048}"
+2026-10-19T13:26:31,yahoo_most_actives,17,CIFR,Cipher Digital Inc.,,,,,"{""chg"": -10.557773, ""vol"": 49555527, ""adv3m"": 37586545, ""mcap"": 3726975744}"
+2026-10-19T13:26:31,yahoo_most_actives,18,F,Ford Motor Company,,,,,"{""chg"": 0.974816, ""vol"": 49267345, ""adv3m"": 46859292, ""mcap"": 49565814784}"
+2026-10-19T13:26:31,yahoo_most_actives,19,BBD,Banco Bradesco Sa,,,,,"{""chg"": -1.73698, ""vol"": 49227669, ""adv3m"": 34399792, ""mcap"": 44255236096}"
+2026-10-19T13:26:31,yahoo_most_actives,20,NU,Nu Holdings Ltd.,,,,,"{""chg"": -1.1541, ""vol"": 45153564, ""adv3m"": 77815892, ""mcap"": 70334832640}"
+2026-10-19T13:26:31,yahoo_most_actives,21,SMCI,"Super Micro Computer, Inc.",,,,,"{""chg"": -9.860362, ""vol"": 44217919, ""adv3m"": 44896304, ""mcap"": 20779814912}"
+2026-10-19T13:26:31,yahoo_most_actives,22,NFLX,"Netflix, Inc.",,,,,"{""chg"": -2.8646219, ""vol"": 44151267, ""adv3m"": 34614664, ""mcap"": 293682642944}"
+2026-10-19T13:26:31,yahoo_most_actives,23,FRMI,Fermi Inc.,,,,,"{""chg"": -6.921941, ""vol"": 41214858, ""adv3m"": 19632015, ""mcap"": 2026380800}"
+2026-10-19T13:26:31,yahoo_most_actives,24,MARA,"MARA Holdings, Inc.",,,,,"{""chg"": -9.603838, ""vol"": 40622718, ""adv3m"": 45779390, ""mcap"": 2908833792}"
+2026-10-19T13:26:31,yahoo_most_actives,25,AMZN,"Amazon.com, Inc.",,,,,"{""chg"": -1.8684231, ""vol"": 40427342, ""adv3m"": 38653442, ""mcap"": 2696578334720}"
