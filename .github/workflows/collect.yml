@@ -1,9 +1,12 @@
 name: hype-collector
 on:
   schedule:
-    - cron: "45 12 * * 1-5"    # snapshot (sommartid: 08:45 ET = 14:45 svensk tid) - hoppar över om utanför 08:30-09:29 ET
-    - cron: "45 13 * * 1-5"    # snapshot (vintertid: 08:45 ET) - samma vakt
-    - cron: "30 22 * * 1-5"    # utfall efter stängning
+    # snapshot: flera försök inom 08:30-09:29 ET, eftersom GitHub ofta försenar schemalagda körningar.
+    # Första körningen som hamnar i fönstret sparar dagens data, övriga hoppar över (snabbvakt nedan).
+    - cron: "32,42,52 12 * * 1-5"          # sommartid (EDT): 08:32-08:52 ET
+    - cron: "2,12,22,32,42,52 13 * * 1-5"  # EDT 09:02-09:22 ET / vintertid (EST) 08:32-08:52 ET
+    - cron: "2,12,22 14 * * 1-5"           # EST 09:02-09:22 ET
+    - cron: "30 22 * * 1-5"                # utfall efter stängning
   workflow_dispatch:
     inputs:
       job: { description: "snapshot eller outcomes", default: "snapshot" }
@@ -16,25 +19,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Snabbvakt (snapshot)
+        id: guard
+        if: github.event_name == 'schedule' && github.event.schedule != '30 22 * * 1-5'
+        run: |
+          T=$((10#$(TZ=America/New_York date +%H%M))); D=$(TZ=America/New_York date +%F)
+          if [ "$T" -lt 830 ] || [ "$T" -gt 929 ]; then echo "utanför fönstret (ET $T) - hoppar över"; echo "skip=true" >> $GITHUB_OUTPUT
+          elif grep -q ",$D," data/candidates.csv 2>/dev/null; then echo "snapshot för $D redan sparad - hoppar över"; echo "skip=true" >> $GITHUB_OUTPUT
+          else echo "kör snapshot (ET $T)"; fi
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
+        if: steps.guard.outputs.skip != 'true'
       - name: Välj jobb
         id: job
+        if: steps.guard.outputs.skip != 'true'
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "j=${{ inputs.job }}" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "30 22 * * 1-5" ]; then echo "j=outcomes" >> $GITHUB_OUTPUT
           else echo "j=snapshot" >> $GITHUB_OUTPUT; fi
       - run: python collector.py ${{ steps.job.outputs.j }} ${{ github.event_name == 'workflow_dispatch' && '--no-guard' || '' }}
+        if: steps.guard.outputs.skip != 'true'
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Bygg arbetsbok (data/idag.xlsx)
+        if: steps.guard.outputs.skip != 'true'
         run: python make_workbook.py
         continue-on-error: true
       - name: Uppdatera loggbok (data/loggbok.xlsx)
+        if: steps.guard.outputs.skip != 'true'
         run: python paper_log.py
         continue-on-error: true
       - name: Spara data
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "collector-bot"; git config user.email "collector-bot@users.noreply.github.com"
           git add data/ || true
