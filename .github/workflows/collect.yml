@@ -1,59 +1,89 @@
 name: hype-collector
+
 on:
   schedule:
-    # snapshot: flera försök inom 08:30-09:29 ET, eftersom GitHub ofta försenar schemalagda körningar.
-    # Första körningen som hamnar i fönstret sparar dagens data, övriga hoppar över (snabbvakt nedan).
-    - cron: "32,42,52 12 * * 1-5"          # sommartid (EDT): 08:32-08:52 ET
-    - cron: "2,12,22,32,42,52 13 * * 1-5"  # EDT 09:02-09:22 ET / vintertid (EST) 08:32-08:52 ET
-    - cron: "2,12,22 14 * * 1-5"           # EST 09:02-09:22 ET
-    - cron: "30 22 * * 1-5"                # utfall efter stängning
+    # Säkerhetsnät: startar om kedjan om den brutits. GitHub kör schemalagda jobb flera timmar sent,
+    # så tidpunkterna sköts av slingan nedan, inte av schemat.
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
-      job: { description: "snapshot eller outcomes", default: "snapshot" }
+      job: { description: "loop, snapshot eller outcomes", default: "loop" }
+
 permissions:
   contents: write
+  actions: write
+
+# En körning åt gången. En väntande körning startar när den pågående är klar.
 concurrency:
   group: data-commit
+  cancel-in-progress: false
+
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Snabbvakt (snapshot)
-        id: guard
-        if: github.event_name == 'schedule' && github.event.schedule != '30 22 * * 1-5'
-        run: |
-          T=$((10#$(TZ=America/New_York date +%H%M))); D=$(TZ=America/New_York date +%F)
-          if [ "$T" -lt 830 ] || [ "$T" -gt 929 ]; then echo "utanför fönstret (ET $T) - hoppar över"; echo "skip=true" >> $GITHUB_OUTPUT
-          elif grep -q ",$D," data/candidates.csv 2>/dev/null; then echo "snapshot för $D redan sparad - hoppar över"; echo "skip=true" >> $GITHUB_OUTPUT
-          else echo "kör snapshot (ET $T)"; fi
       - uses: actions/setup-python@v5
-        if: steps.guard.outputs.skip != 'true'
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-        if: steps.guard.outputs.skip != 'true'
-      - name: Välj jobb
-        id: job
-        if: steps.guard.outputs.skip != 'true'
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "j=${{ inputs.job }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "30 22 * * 1-5" ]; then echo "j=outcomes" >> $GITHUB_OUTPUT
-          else echo "j=snapshot" >> $GITHUB_OUTPUT; fi
-      - run: python collector.py ${{ steps.job.outputs.j }} ${{ github.event_name == 'workflow_dispatch' && '--no-guard' || '' }}
-        if: steps.guard.outputs.skip != 'true'
+
+      - name: Enstaka jobb (manuell start med snapshot eller outcomes)
+        if: github.event_name == 'workflow_dispatch' && inputs.job != 'loop'
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-      - name: Bygg arbetsbok (data/idag.xlsx)
-        if: steps.guard.outputs.skip != 'true'
-        run: python make_workbook.py
-        continue-on-error: true
-      - name: Uppdatera loggbok (data/loggbok.xlsx)
-        if: steps.guard.outputs.skip != 'true'
-        run: python paper_log.py
-        continue-on-error: true
-      - name: Spara data
-        if: steps.guard.outputs.skip != 'true'
         run: |
+          python collector.py ${{ inputs.job }} --no-guard
+          python make_workbook.py || true
+          python paper_log.py || true
           git config user.name "collector-bot"; git config user.email "collector-bot@users.noreply.github.com"
           git add data/ || true
           git diff --staged --quiet || (git commit -m "data $(date -u +%F-%H%M)" && git pull --rebase -q && git push)
+
+      - name: Slinga (snapshot 09:15-09:27 ET, utfall efter 17:10 ET)
+        if: github.event_name != 'workflow_dispatch' || inputs.job == 'loop'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ROUND_MINUTES: "320"   # hur länge en omgång pågår (jobbgränsen hos GitHub är 360 min)
+          SNAP_FROM: "915"       # ögonblicksbilden tas i detta fönster, New York-tid (samma tid som 6-23 okt)
+          SNAP_TO: "927"
+          OUT_FROM: "1710"       # utfall hämtas tidigast då, New York-tid
+          POLL: "45"             # sekunder mellan kontroller
+        run: |
+          git config user.name "collector-bot"; git config user.email "collector-bot@users.noreply.github.com"
+          save() {
+            git add data/ || true
+            if ! git diff --staged --quiet; then
+              git commit -q -m "data $(date -u +%F-%H%M)"
+              git pull -q --rebase origin main || true
+              git push -q || echo "push misslyckades, försöker igen nästa gång"
+            fi
+          }
+          END=$(( $(date +%s) + ROUND_MINUTES * 60 ))
+          OUT_DONE=""; TRIES=0; TRY_DAY=""
+          echo "omgång startad $(TZ=America/New_York date '+%F %H:%M') ET"
+          while [ "$(date +%s)" -lt "$END" ]; do
+            T=$((10#$(TZ=America/New_York date +%H%M))); D=$(TZ=America/New_York date +%F); W=$(TZ=America/New_York date +%u)
+            if [ "$TRY_DAY" != "$D" ]; then TRY_DAY="$D"; TRIES=0; fi
+            if [ "$W" -le 5 ] && [ "$T" -ge "$SNAP_FROM" ] && [ "$T" -le "$SNAP_TO" ] && [ "$TRIES" -lt 3 ] && ! grep -q ",$D," data/candidates.csv 2>/dev/null; then
+              TRIES=$((TRIES + 1))
+              echo "snapshot $D (ET $T, försök $TRIES)"
+              python collector.py snapshot || echo "snapshot misslyckades"
+              python make_workbook.py || true
+              save
+            fi
+            if [ "$W" -le 5 ] && [ "$T" -ge "$OUT_FROM" ] && [ "$OUT_DONE" != "$D" ]; then
+              echo "utfall $D (ET $T)"
+              python collector.py outcomes || echo "outcomes misslyckades"
+              python paper_log.py || true
+              save
+              OUT_DONE="$D"
+            fi
+            sleep "$POLL"
+          done
+
+      - name: Starta nästa omgång
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.job == 'loop')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --repo "$GITHUB_REPOSITORY" --ref main -f job=loop
